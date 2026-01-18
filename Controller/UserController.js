@@ -4,19 +4,19 @@ const path = require('path');
 
 //index.html
 exports.getindexpage = async (req, res) => {
-  res.sendFile(path.join(__dirname, '../../Frontend/index.html'));
+  res.sendFile(path.join(__dirname, '../Frontend/index.html'));
 }
 //Home Page
 exports.gethomepage = async (req, res) => {
-  res.sendFile(path.join(__dirname, '../../Frontend/HomePage.html'));
+  res.sendFile(path.join(__dirname, '../Frontend/HomePage.html'));
 }
 //Admin page
 exports.getadminpage = async (req, res) => {
-  res.sendFile(path.join(__dirname, '../../Frontend/Adimpage.html'));
+  res.sendFile(path.join(__dirname, '../Frontend/Adimpage.html'));
 }
 //Login Page
 exports.getloginpage = async (req, res) => {
-  res.sendFile(path.join(__dirname, '../../Frontend/loginPage.html'));
+  res.sendFile(path.join(__dirname, '../Frontend/loginPage.html'));
 }
 //Login Data Read
 exports.getlogindata = async (req, res) => {
@@ -52,12 +52,12 @@ exports.getlogindata = async (req, res) => {
 //profile page
 
 exports.getprofilepage = async (req, res) => {
-  res.sendFile(path.join(__dirname, '../../Frontend/ProfilePage.html'));
+  res.sendFile(path.join(__dirname, '../Frontend/ProfilePage.html'));
 }
 
 // Signup page
 exports.getsignuppage = async (req, res) => {
-  res.sendFile(path.join(__dirname, '../../Frontend/SignupPage.html'));
+  res.sendFile(path.join(__dirname, '../Frontend/SignupPage.html'));
 };
 //Signup Data read
 exports.getsignupdata = async (req, res) => {
@@ -80,4 +80,5 @@ exports.getsignupdata = async (req, res) => {
     res.status(500).send("Signup failed");
   }
 };
+
 
